@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- 파일명: index.html | my.arete929.kr 내 앱 지도(런처보드) — 비밀번호로 들어가는 나만의 화면 | @version 2.20.0 — 앱 링크가 관문 주소면 연결 방식(자체 페이지·화면 HTML 포함)과 상관없이 지도에 관문 이름표 | @version 2.19.1 — 지도 타일에 연필(고치기) 단추 | @version 2.19.0 — 공개한 타일은 색 테두리+색 배경으로 구분, «이지» 단추(혜원이지·혜원폰 바로가기에 내기) | @version 2.18.0 — 큰 가지 색을 직접 고르기(설정 › 가지 색, 서버 저장) | @version 2.17.0 — 지도 모양 «차트형»(가운데 제목에서 양쪽으로 갈라지는 트리, 직각선, 가지 색은 앱 지도처럼) | @version 2.16.2 — 관문 보기 가운데 상자도 끌어 옮기기 | @version 2.16.1 — 관문 보기 끌기: 아래로 제한 없이(바탕이 늘어남) | @version 2.16.0 — 관문 보기에서 이름표·칸을 끌어 옮기기(위치 저장) | @version 2.15.0 — «주소 칸»을 «관문»으로 이름 바꿈 · «관문» 보기(연결한 칸만 따로 마인드맵, 방식별/주제별 묶기) · 칸마다 주제 | @version 2.13.0 — 화면 HTML 칸에 «📋 붙여넣기»(클립보드에서 바로)·«🗑 코드 비우기» 버튼 | @version 2.12.0 — 주소 칸 아코디언(접었다 펼치기) · 화면 HTML 코드 아코디언(코드 있음 표시) · 글자 말고 이름 짓기(vote 등) · 수정·삭제 | @version 2.11.1 — «HTML 붙여넣기» → «화면 HTML»(툴팁·안내: 스크립트는 JSON API 로) · 주소 칸을 머리글로 꺼냄 · HTML 붙여넣기(파일 올리기·미리보기) · 주소 칸 «자체 페이지» 모드(구글 주소 거치지 않음) · 주소 칸 a–z(a.arete929.kr…z) · 앱 카드에서 바로 연결 · 앱 이름 앞 이모지 아이콘(자동 추측·직접 고르기) · 마인드맵 편집(가지 추가·이름·삭제·끌어 붙이기) · 도메인 연결 선 아이콘 · 도메인 연결 모아보기 · 중간 다리(묶음 이름의 슬래시) · 지도 바탕 고정 크기+자유 끌기 · 지난 앱 이름표도 더블클릭으로 접기·펴기 · 목록을 묶음(다리)별로 나눠 보기(기본) · 이름표 더블클릭으로 묶음 접기·펴기 · 묶음 옮기기는 놓자마자 바로 바뀌고 저장은 뒤에서 · 앱을 끌어 다른 묶음 가지에 놓으면 묶음 변경 · 빈 곳 끌어 화면 이동 · 확대·축소 단추(맞춤 포함) · 고른 모양을 모든 화면에서 · 가지 끌기 -->
+<!-- 파일명: index.html | my.arete929.kr 내 앱 지도(런처보드) — 비밀번호로 들어가는 나만의 화면 | @version 2.20.1 — 가지형·섬 지도에서 가지·앱을 지도 바닥 아래로도 끌 수 있게(바탕이 따라 늘어남) | @version 2.20.0 — 앱 링크가 관문 주소면 연결 방식(자체 페이지·화면 HTML 포함)과 상관없이 지도에 관문 이름표 | @version 2.19.1 — 지도 타일에 연필(고치기) 단추 | @version 2.19.0 — 공개한 타일은 색 테두리+색 배경으로 구분, «이지» 단추(혜원이지·혜원폰 바로가기에 내기) | @version 2.18.0 — 큰 가지 색을 직접 고르기(설정 › 가지 색, 서버 저장) | @version 2.17.0 — 지도 모양 «차트형»(가운데 제목에서 양쪽으로 갈라지는 트리, 직각선, 가지 색은 앱 지도처럼) | @version 2.16.2 — 관문 보기 가운데 상자도 끌어 옮기기 | @version 2.16.1 — 관문 보기 끌기: 아래로 제한 없이(바탕이 늘어남) | @version 2.16.0 — 관문 보기에서 이름표·칸을 끌어 옮기기(위치 저장) | @version 2.15.0 — «주소 칸»을 «관문»으로 이름 바꿈 · «관문» 보기(연결한 칸만 따로 마인드맵, 방식별/주제별 묶기) · 칸마다 주제 | @version 2.13.0 — 화면 HTML 칸에 «📋 붙여넣기»(클립보드에서 바로)·«🗑 코드 비우기» 버튼 | @version 2.12.0 — 주소 칸 아코디언(접었다 펼치기) · 화면 HTML 코드 아코디언(코드 있음 표시) · 글자 말고 이름 짓기(vote 등) · 수정·삭제 | @version 2.11.1 — «HTML 붙여넣기» → «화면 HTML»(툴팁·안내: 스크립트는 JSON API 로) · 주소 칸을 머리글로 꺼냄 · HTML 붙여넣기(파일 올리기·미리보기) · 주소 칸 «자체 페이지» 모드(구글 주소 거치지 않음) · 주소 칸 a–z(a.arete929.kr…z) · 앱 카드에서 바로 연결 · 앱 이름 앞 이모지 아이콘(자동 추측·직접 고르기) · 마인드맵 편집(가지 추가·이름·삭제·끌어 붙이기) · 도메인 연결 선 아이콘 · 도메인 연결 모아보기 · 중간 다리(묶음 이름의 슬래시) · 지도 바탕 고정 크기+자유 끌기 · 지난 앱 이름표도 더블클릭으로 접기·펴기 · 목록을 묶음(다리)별로 나눠 보기(기본) · 이름표 더블클릭으로 묶음 접기·펴기 · 묶음 옮기기는 놓자마자 바로 바뀌고 저장은 뒤에서 · 앱을 끌어 다른 묶음 가지에 놓으면 묶음 변경 · 빈 곳 끌어 화면 이동 · 확대·축소 단추(맞춤 포함) · 고른 모양을 모든 화면에서 · 가지 끌기 -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -560,8 +560,8 @@ main.panning,main.panning *{cursor:grabbing!important;user-select:none;-webkit-u
 const CFG={
   api:'https://script.google.com/macros/s/AKfycbwot9uum8L5CUb6ouJdI03nwg6jS8WPJ0zu91y8EthdYWf0mVSMLws4zV2I6cEWry_0/exec',
   front:'https://arete929.kr/',
-  version:'v2.20.0',
-  deployed:'2026-12-05 00:55'                          // 배포할 때 실제 시각(KST, 예: 2026-11-17 21:30)을 넣는다
+  version:'v2.20.1',
+  deployed:'2026-12-07 22:44'                          // 배포할 때 실제 시각(KST, 예: 2026-11-17 21:30)을 넣는다
 };
 /* ──────────────────────────────────────────────────── */
 const QS=new URLSearchParams(location.search), DEMO=QS.get('demo')==='1';
@@ -935,8 +935,9 @@ document.addEventListener('pointermove',e=>{
   }
   if(D.xy){
     const mr=main.querySelector('.zin').getBoundingClientRect(), r=D.el.getBoundingClientRect(), cur=D.el._o||[0,0], bx=r.left-cur[0]*Z, by=r.top-cur[1]*Z;
-    const nx=Math.max((mr.left+2-bx)/Z,Math.min((mr.right-r.width-2-bx)/Z,D.start[0]+dx)), ny=Math.max((mr.top+2-by)/Z,Math.min((mr.bottom-r.height-2-by)/Z,D.start[1]+dy));
-    POS[D.key]=[+(nx/D.W).toFixed(4),+(ny/D.W).toFixed(4)]; applyXY(); if(V==='a') wiresA(); else wiresB(); dropHint(D); return;
+    /* v2.20.1 — 아래로는 지도 바닥에 막히지 않는다(바탕이 따라 늘어난다 · 저장값 한도 2.9×폭). 좌우·위는 그대로 */
+    const nx=Math.max((mr.left+2-bx)/Z,Math.min((mr.right-r.width-2-bx)/Z,D.start[0]+dx)), ny=Math.max((mr.top+2-by)/Z,Math.min(2.9*D.W,D.start[1]+dy));
+    POS[D.key]=[+(nx/D.W).toFixed(4),+(ny/D.W).toFixed(4)]; applyXY(); if(V==='a') wiresA(); else wiresB(); zBox(); dropHint(D); return;
   }
   /* 안 넘어가게: 가지(=이름표+딸린 앱들) 또는 앱 하나의 네모가 칸 안에 머물게 */
   /* 칸 밖으로도 자유롭게(바탕이 따라 넓어진다). 저장값 한도(±2.9 × 칸 너비)만 지킨다 */
